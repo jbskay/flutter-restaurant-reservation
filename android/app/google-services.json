@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407121121129",
+    "project_id": "resto-muka",
+    "storage_bucket": "resto-muka.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407121121129:android:56f59f48cfd7eddd8a37f8",
+        "android_client_info": {
+          "package_name": "com.jbskay.muka_resto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZpOWuqTIxCQUrnEtxxXQscpCI8rh7GDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
